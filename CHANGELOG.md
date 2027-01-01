@@ -16,6 +16,7 @@ until 1.0.0.
 - Review pull requests with `abuzucom/agents-personas` v1.19.1. The foucault,
   euler, and freeman reviews run on every pull request. The adorno, generay,
   and havel reviews run on a label.
+- Put the `Artist - Title` pattern in code spans in two documents.
 
 ### Added
 
