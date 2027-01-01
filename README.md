@@ -463,6 +463,18 @@ naming, commit format, style rules, and security constraints. The checks
 in `scripts/` enforce the mechanically checkable subset, and CI runs them
 on every pull request.
 
+## Roadmap
+
+The roadmap lives in GitHub issues. The [task index](https://github.com/abuzucom/1a2n-track-ocr/issues/47) shows
+which tasks can start now. The stages run in this order:
+
+1. [HW](https://github.com/abuzucom/1a2n-track-ocr/issues/48):
+   one rig reads a real XDJ-1000 screen and reaches the overlay.
+2. [MODEL](https://github.com/abuzucom/1a2n-track-ocr/issues/49):
+   the firmware reads track names with a trained model on the board.
+3. [UPKEEP](https://github.com/abuzucom/1a2n-track-ocr/issues/50):
+   the repository follows the current organization policy.
+
 ## License
 
 MIT, see `LICENSE`.
