@@ -17,6 +17,8 @@ until 1.0.0.
   euler, and freeman reviews run on every pull request. The adorno, generay,
   and havel reviews run on a label.
 - Put the `Artist - Title` pattern in code spans in two documents.
+- Use a placeholder user name in `docs/xdj_screen_reference.md`. Approve the
+  scanner vendor's account name in the FCC photo PDF.
 
 ### Added
 

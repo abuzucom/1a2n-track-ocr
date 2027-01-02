@@ -3,7 +3,7 @@
 Screen layout notes for the Pioneer XDJ-1000 and XDJ-1000MK2, from manual
 diagrams. Defines the firmware's ROI (region of interest) placement for
 the camera-based OCR pipeline. See the plan at
-`C:\Users\jtaya\.claude\plans\let-s-plan-it-out-enumerated-lerdorf.md` and
+`C:\Users\<user>\.claude\plans\let-s-plan-it-out-enumerated-lerdorf.md` and
 the project memory `project_xdj_ocr_architecture.md`.
 
 ## Source manuals
