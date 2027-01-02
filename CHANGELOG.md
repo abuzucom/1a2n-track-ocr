@@ -11,6 +11,8 @@ until 1.0.0.
 
 ### Added
 
+- Add a Roadmap section to the README. It links the task index in the GitHub
+  issues.
 - An editable KiCad 10 reconstruction of the W11 mainboard and expansion
   board schematics, with a KiCad-generated PDF plot, grouped BOM, source
   table, and clean ERC validation.
