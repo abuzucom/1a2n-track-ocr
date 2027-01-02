@@ -1,21 +1,44 @@
-.PHONY: sync check lint test
+.PHONY: app-test sync check lint test identity changelog
 
-# Adapted from abuzucom/agents. The upstream lint target is kept as-is;
-# the extra targets below cover this repo's own code, which the template
-# has no equivalent for.
+# Overridable so a platform without this name can supply its own:
+#   make test PYTHON=py
+PYTHON ?= python3
+
+PROSE_FILES = AGENTS.md \
+	README.md \
+	CHANGELOG.md \
+	docs/template-drift.md \
+	docs/project-orientation.md \
+	docs/repository-guide.md \
+	docs/pr-security-review.md \
+	plan/HANDOFF.md.example \
+	SECURITY.md.example \
+	CONTRIBUTING.md.example
 
 sync:
-	python scripts/sync.py
+	$(PYTHON) scripts/sync.py
 
 check:
-	python scripts/sync.py --check
+	$(PYTHON) scripts/sync.py --check
+
+changelog:
+	$(PYTHON) scripts/check_changelog.py
 
 lint:
-	python scripts/lint_style.py
-	python scripts/check_us_spelling.py AGENTS.md
-	python scripts/check_english_only.py AGENTS.md
-	python scripts/check_ascii.py AGENTS.md README.md CHANGELOG.md THIRD-PARTY-NOTICES.md
+	$(PYTHON) scripts/lint_style.py
+	$(PYTHON) scripts/check_us_spelling.py $(PROSE_FILES)
+	$(PYTHON) scripts/check_english_only.py $(PROSE_FILES)
+	$(PYTHON) scripts/check_hedging.py $(PROSE_FILES)
+	$(PYTHON) scripts/check_anti_delegation.py $(PROSE_FILES)
+	$(PYTHON) scripts/check_conflict_markers.py
+	$(PYTHON) scripts/check_test_names.py --all
 
 test:
-	cd server && python -m pytest tests/
-	cd ml && python -m pytest tests/
+	$(PYTHON) scripts/run_tests.py
+
+identity:
+	$(PYTHON) scripts/check_git_identity.py --advise
+
+app-test:
+	cd server && $(PYTHON) -m pytest tests/
+	cd ml && $(PYTHON) -m pytest tests/

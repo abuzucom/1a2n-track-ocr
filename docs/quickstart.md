@@ -323,7 +323,7 @@ Every screen change gets captured, read, and saved automatically.
 Specifically make these happen at least a few times each, since normal
 play does not produce enough of them on its own:
 
-- A track with a recognizable "Artist - Title" style name.
+- A track with a recognizable `Artist - Title` style name.
 - A track with no separate artist in the name at all.
 - A track with a parenthetical remix or version tag, like
   "Song (Someone's Remix)".

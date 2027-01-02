@@ -1,0 +1,4 @@
+# Approved placeholder names in user-profile paths (AGENTS.md Rule 8).
+# Format: <repo-relative file><TAB><name>. One exact pair per line.
+# Each entry needs individual human approval. Never list a real name.
+docs/W11-fcc-internal-photos-teardown.pdf	administrator

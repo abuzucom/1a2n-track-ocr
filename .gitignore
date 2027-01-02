@@ -105,3 +105,9 @@ server/output/
 ml/dataset/chars/
 ml/model_output/
 firmware/models/
+
+# Local zones of the agents gate set. They never belong in commits.
+.gate-staging/
+.comment-drafts/
+.scratch/
+.worktrees/

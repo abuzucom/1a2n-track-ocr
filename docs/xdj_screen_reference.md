@@ -3,7 +3,7 @@
 Screen layout notes for the Pioneer XDJ-1000 and XDJ-1000MK2, from manual
 diagrams. Defines the firmware's ROI (region of interest) placement for
 the camera-based OCR pipeline. See the plan at
-`C:\Users\jtaya\.claude\plans\let-s-plan-it-out-enumerated-lerdorf.md` and
+`C:\Users\<user>\.claude\plans\let-s-plan-it-out-enumerated-lerdorf.md` and
 the project memory `project_xdj_ocr_architecture.md`.
 
 ## Source manuals
@@ -92,9 +92,9 @@ display. Real filenames from the manual's example list: `Firefly
 `Around Summer`, `Jupiter Rising (Circus Recordings)`, `One of These
 Days`, `Big`.
 
-None follow a clean "Artist - Title" pattern. No separate artist column;
+None follow a clean `Artist - Title` pattern. No separate artist column;
 track/folder names sit next to a note icon. The artist-splitting
-heuristic (leading "Artist - Title" pattern in `track`) applies to a
+heuristic (leading `Artist - Title` pattern in `track`) applies to a
 minority of real tracks. "Feat" credits and parenthetical remix/label
 tags are at least as common as a dash-separated artist prefix. Use these
 as test cases for the artist-splitting logic and for checking the
